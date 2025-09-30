@@ -1,0 +1,23 @@
+hide_download: true
+hide_download_original: null
+leftnav:
+- identifier: 67756539-23b4-9ad0-9cce-47cfb4f51f9e
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: ddb9fd29-26b9-3056-1d8f-fd5723cd92fe
+  name: Calendar
+  pageRef: /pages/calendar
+  weight: 20
+- identifier: e2ef67c5-f6a3-9fbb-6f49-e2f5068d8bed
+  name: Readings
+  pageRef: /pages/readings
+  weight: 30
+- identifier: 4cd4f8ab-5df4-5776-0d04-808276c19afa
+  name: Assignments
+  pageRef: /pages/assignments
+  weight: 40
+- identifier: f077fab3-62e3-5f39-3186-b1594da77186
+  name: Related Resources
+  pageRef: /pages/related-resources
+  weight: 50
